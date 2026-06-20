@@ -205,6 +205,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost lightgbm
 
 ## Author
 
-**Vishesh Chaturvedi**  
-B.Tech CSE — Maharishi Dayanand University | B.Sc Data Science — IIT Madras  
-[github.com/vishesh1603](https://github.com/vishesh1603) · [LinkedIn](https://linkedin.com/in/vishesh-chaturvedi1603-2718b12a3) · Delhi, India
+**Madhav Chaturvedi**  
